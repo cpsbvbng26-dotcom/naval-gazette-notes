@@ -13,6 +13,9 @@ body:
 
         2026-12-01 から、この様式は「突き合わせの受付」で確かめます。「どこか」の所に「書いてあること」の語がそのとおりにあれば、ラベル「quote verified」が付きます。見つからなければ、ラベル「not verified」と決まった文のコメントを付け、その申し立ては受け付けません。本文を直すか新しい issue を開けば、もう一度確かめます。誤りかどうかは、人が読んで決めます。突き合わせの受付は、どの issue も閉じず、人が読みます。
         From 2026-12-01, this form is checked by the checked intake. If the words under "What it says" occur at the location under "Where", the label "quote verified" is added. If they do not, the label "not verified" and a fixed comment are added, and the claim is not accepted; editing the issue or opening a new one runs the check again. Whether it is an error is decided by a person who reads it. The checked intake never closes an issue; a person reads every one.
+
+        この issue の題・本文・コメントは、どの言語モデルにも渡しません。メールの中身も渡しません。運営者が自分で読み、決まった規則の台本だけで扱います。2026-11-30 に、言語モデルに渡すことへの同意の欄を外しました。
+        The title, text and comments of this issue are given to no language model, and neither is the content of an email. The operator reads them in person and handles them only with scripts that follow fixed rules. The box of consent to giving an issue to a language model was removed on 2026-11-30.
   - type: input
     id: where
     attributes:
@@ -51,13 +54,3 @@ body:
         - 機械の検査 / Automated check
     validations:
       required: true
-  - type: checkboxes
-    id: consent
-    attributes:
-      label: 言語モデルに渡ること / Use of a language model
-      description: |
-        運営者は、これらのリポジトリの作業を Claude Code で行います。その作業のあいだ、この issue の題と本文は、Anthropic（米国）の言語モデル Claude に渡ることがあります。運営者は、これを個人情報保護法第 28 条の外国にある第三者への提供として扱います。米国の制度と Anthropic の措置は、[免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「issue の中身と言語モデル」の節にあります。同意は、いつでも撤回できます。同意しないときは、免責事項にあるメールの宛先で知らせることもできます。メールの中身は、言語モデルに渡しません。
-        The operator works on these repositories with Claude Code. During that work, the title and text of this issue may be given to Claude, the language model of Anthropic (United States). The operator treats this as a provision of personal data to a third party in a foreign country under Article 28 of Japan's Act on the Protection of Personal Information. The system of the United States and Anthropic's measures are in the section "Issues and the language model" of the [disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md). The consent can be withdrawn at any time. Without it, the error can be reported by email instead, to the address the disclaimer gives. The content of an email is not given to a language model.
-      options:
-        - label: この issue の題と本文を、運営者が Claude（Anthropic、米国）に渡すことに同意します。 / I consent to the operator giving the title and text of this issue to Claude (Anthropic, United States).
-          required: true
